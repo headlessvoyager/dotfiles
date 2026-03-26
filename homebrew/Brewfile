@@ -1,0 +1,141 @@
+#---------------------------------------------------------------------------------------
+# ---{ Brewfile } -----------------------------------------------------------------------
+# ---------------------------------------------------------------------------------------
+#
+#   This file lists some of the programs that I use on mac OSX
+#
+#   `brew bundle cleanup`               Will tell you how out of sync this file is
+#   `brew bundle cleanup --force`       Remove stuff that are not in this file
+#   `brew bundle`                       Install everything listed in this file
+#
+# ---{ Taps } ---------------------------------------------------------------------------
+#
+#   These are the packages reposititories that homebrew should look at
+#
+
+cask_args appdir: '/Applications'
+cask_args fontdir: '/Library/Fonts'
+
+tap 'homebrew/cask'
+tap 'homebrew/core'
+
+tap 'koekeishiya/formulae'
+
+tap 'auth0/auth0-cli'
+
+# ---{ Brews } --------------------------------------------------------------------------
+
+brew 'aria2'
+brew 'auth0'
+brew 'coreutils'
+brew 'gnu-sed'
+brew 'gnupg'
+brew 'grep'
+brew 'hackrf'
+brew 'hopenpgp-tools'
+brew 'ical-buddy'
+brew 'kubectx'
+brew 'libbladerf'
+brew 'librtlsdr'
+brew 'lua-language-server'
+brew 'nmap'
+brew 'macchina'
+brew 'minikube'
+brew 'mpv'
+brew 'pinentry-mac'
+brew 'portaudio'
+brew 'proxychains-ng'
+brew 'rtl-sdr'
+brew 'soapyrtlsdr'
+brew 'spotifyd'
+brew 'stow'
+brew 'syncthing'
+brew 'trash'
+brew 'tree'
+# brew 'urh'
+brew 'volk'
+brew 'wget'
+brew 'xdg-ninja'
+brew 'ykman'
+brew 'yubikey-personalization'
+brew 'zstd'
+brew 'zellij'
+
+brew 'openjdk'
+brew 'maven'
+brew 'carthage'
+brew 'gradle'
+
+brew 'git'
+
+
+# ---{ Casks } --------------------------------------------------------------------------
+#
+#   `brew cask` is an extension to `brew` that allows for the management of graphical
+#   applications through the cask project
+#
+
+cask 'font-hack'
+cask 'font-ia-writer-quattro'
+cask 'font-iosevka'
+cask 'font-iosevka-nerd-font'
+cask 'font-jetbrains-mono'
+
+# cask 'calibre'
+cask 'alt-tab'
+cask 'appcleaner'
+cask 'beardedspice'
+cask 'blender'
+cask 'burp-suite'
+cask 'caffeine'
+cask 'charles'
+cask 'claude-code'
+cask 'cyberduck'
+cask 'discord'
+cask 'dropbox'
+cask 'epic-games'
+# cask 'freecad'
+cask 'gpg-suite-no-mail'
+cask 'ghostty'
+cask 'hiddenbar'
+cask 'inkscape'
+cask 'itsycal'
+cask 'karabiner-elements'
+cask 'keka'
+cask 'monitorcontrol'
+cask 'obsidian'
+cask 'openemu'
+cask 'openscad'
+cask 'rancher'
+cask 'rectangle'
+cask 'raycast'
+cask 'react-native-debugger'
+cask 'signal'
+cask 'skim'
+cask 'spotify'
+cask 'steam'
+cask 'tailscale-app'
+cask 'transmission'
+cask 'ubersicht'
+cask 'ultimaker-cura'
+cask 'utm'
+cask 'vlc'
+cask 'whatsapp'
+cask 'wireshark-app'
+cask 'xquartz'
+cask 'zed'
+cask 'zen'
+
+cask 'gqrx'
+cask 'cubicsdr'
+
+cask 'temurin'
+
+# ---------------------------------------------------------------------------------------
+# Other programs
+# ---------------------------------------------------------------------------------------
+# - 1password
+# - keybase
+# - yubico authenticator
+
+# ---------------------------------------------------------------------------------------

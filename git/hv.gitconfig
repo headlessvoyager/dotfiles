@@ -1,0 +1,9 @@
+[user]
+    name = Vikram
+
+[credential]
+    helper = osxkeychain
+
+# Personal repos easy
+[url "git@github.com:headless-voyager/"]
+    insetadOf = "hv:"

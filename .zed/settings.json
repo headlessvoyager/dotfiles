@@ -1,0 +1,11 @@
+{
+  "format_on_save": "on",
+  "languages": {
+    "Shell Script": {
+      "formatter": "language_server",
+    },
+    "TOML": {
+      "formatter": "auto",
+    },
+  },
+}

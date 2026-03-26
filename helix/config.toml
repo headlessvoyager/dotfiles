@@ -1,0 +1,11 @@
+theme = "rose_pine_dawn"
+
+[editor]
+line-number = "relative"
+shell = ["fish", "-c"]
+color-modes = true
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"

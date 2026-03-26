@@ -1,0 +1,11 @@
+# Headless voyager
+Host github.com
+	User git
+	IdentityAgent "~/.1password/agent.sock"
+	IdentityFile ~/.ssh/github_com_ed25519.pub
+	IdentitiesOnly yes
+
+Host gitlab.com
+	IdentityFile ~/.ssh/gitlab_com_rsa
+	PreferredAuthentications publickey
+	User git
